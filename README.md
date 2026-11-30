@@ -33,3 +33,4 @@ pytest -q
 "# pnel-free" 
 "# aurevonpanel" 
 "# aurevonpanel" 
+"# aurevonpanel" 
